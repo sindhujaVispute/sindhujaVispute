@@ -74,7 +74,7 @@ Upload a PDF to S3, Lambda calls the Groq API for an AI summary, results land in
 ## Toolbox
  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,grafana,shell,docker,kubernetes,terraform,aws,azure,linux,githubactions,git,fastapi,flask,tensorflow,postgres,mysql,sqlite&perline=9" alt="Tech stack icons"/>
+  <img src="https://skillicons.dev/icons?i=python,grafana,bash,docker,kubernetes,terraform,aws,azure,linux,githubactions,git,fastapi,flask,tensorflow,postgres,mysql,sqlite&perline=9" alt="Tech stack icons"/>
 </p>
  
 <p align="center">
