@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sindhuja-vispute-65a0aa24b/"><img src="https://img.shields.io/badge/Let's_connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Domain-MLOps_%7C_DevOps_%7C_Cloud-2DD4BF?style=for-the-badge" alt="Domain"/>
-  <img src="https://img.shields.io/badge/Based_in-Pune,_India-orange?style=for-the-badge" alt="Pune"/>
+ 
 </p>
  
 ---
